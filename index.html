@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duo Capture Support · 入镜技术支持</title>
+  <meta name="description" content="Support for Duo Capture / 入镜. Contact the developer, read FAQs, permissions, subscriptions, and privacy information.">
+  <style>
+    :root {
+      --bg: #f4f8fb;
+      --paper: #ffffff;
+      --ink: #111827;
+      --muted: #5b6472;
+      --line: rgba(17, 24, 39, 0.12);
+      --accent: #0b8fcf;
+      --accent-soft: rgba(11, 143, 207, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 92% 0%, rgba(11, 143, 207, 0.22), transparent 34rem),
+        radial-gradient(circle at 0% 100%, rgba(16, 185, 129, 0.16), transparent 30rem),
+        var(--bg);
+    }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 42px 22px 80px; }
+    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 34px; }
+    .brand { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    h1 { margin: 6px 0 0; font-size: 36px; line-height: 1.15; letter-spacing: -0.03em; }
+    h2 { font-size: 20px; margin: 28px 0 10px; letter-spacing: -0.02em; }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+    p, li { color: var(--ink); }
+    a { color: var(--accent); }
+    .muted { color: var(--muted); }
+    .card {
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin: 0 0 16px;
+      backdrop-filter: blur(18px);
+    }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 650;
+    }
+    nav a { color: var(--muted); margin-right: 14px; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--ink); }
+    .mail { display: inline-block; margin-top: 8px; font-size: 20px; font-weight: 650; text-decoration: none; }
+    ul { margin: 0; padding-left: 1.15em; }
+    li { margin: 0.35em 0; }
+    footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 560px) {
+      header { display: block; }
+      h1 { font-size: 32px; }
+      nav a { display: inline-block; margin-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">EntroSpire</div>
+        <h1>Duo Capture Support</h1>
+        <p class="muted">Technical support for Duo Capture / 入镜 on iPhone and iPad.</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#faq">FAQ</a>
+      <a href="#permissions">Permissions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <section class="card" id="contact" style="margin-top: 22px;">
+      <span class="pill">Contact</span>
+      <h2 style="margin-top: 10px;">Ask a question or request support</h2>
+      <p>Email the developer. Please include your device model, iOS or iPadOS version, Duo Capture app version, and a short description of the issue.</p>
+      <p>请发送邮件给开发者，并附上设备型号、iOS 或 iPadOS 版本、入镜 App 版本以及问题简述。</p>
+      <a class="mail" href="mailto:tzattack@gmail.com?subject=Duo%20Capture%20Support">tzattack@gmail.com</a>
+      <p class="muted">We typically reply within 1–2 business days. 通常在 1–2 个工作日内回复。</p>
+    </section>
+
+    <h2 id="faq">FAQ</h2>
+    <div class="card">
+      <h3>What is Duo Capture?</h3>
+      <p>Duo Capture (Chinese name: 入镜) is a camera app for recording both the front and rear camera views in one capture experience. It supports photo and video capture, picture-in-picture composition, overlay movement and scaling, composition grids, and saving composed or separate camera videos when available.</p>
+
+      <h3>Why are some features marked Pro?</h3>
+      <p>Optional membership unlocks advanced creator controls such as overlay shape switching, dragging and scaling the overlay, composition grids, camera parameter choices, and advanced output settings. Purchases and restores are handled by Apple In-App Purchase and StoreKit.</p>
+
+      <h3>How do I restore a purchase?</h3>
+      <p>Open the membership screen and tap Restore. To manage or cancel a subscription, open iOS Settings → Apple Account → Subscriptions.</p>
+
+      <h3>Why does dual camera not work on some devices?</h3>
+      <p>Duo Capture requires devices that support simultaneous front and rear capture through Apple multi-camera APIs. If the device cannot sustain multi-camera capture, the app shows an unsupported or performance-limited state.</p>
+
+      <h3>Does Duo Capture upload my photos or videos?</h3>
+      <p>No. Captured media is processed on device and saved to your photo library based on your selected settings. The app does not operate its own account system or upload your captures to EntroSpire servers.</p>
+    </div>
+
+    <h2 id="permissions">Permissions</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Camera</strong> — required to preview and capture front and rear camera views.</li>
+        <li><strong>Microphone</strong> — used only when recording video with audio.</li>
+        <li><strong>Photo Library Add</strong> — used to save captured photos and videos.</li>
+        <li><strong>Photo Library Read</strong> — used to show the latest album thumbnail and open saved media.</li>
+        <li><strong>Network</strong> — used to fetch App Store metadata for recommended EntroSpire apps shown in Settings. StoreKit may also contact Apple for product, purchase, and restore information.</li>
+      </ul>
+    </div>
+
+    <h2>中文说明</h2>
+    <div class="card">
+      <p>入镜是一款用于前后双摄创作的相机 App。你可以同时使用前置和后置摄像头，把自己和眼前发生的事情一起拍进画面。</p>
+      <p>如果遇到购买、恢复购买、权限、拍摄或保存问题，请通过上方邮箱联系我们。</p>
+      <ul>
+        <li>相机权限：用于前后摄预览和拍摄。</li>
+        <li>麦克风权限：仅在录制带声音的视频时使用。</li>
+        <li>照片图库权限：用于保存照片/视频、显示最近照片缩略图和打开已保存内容。</li>
+        <li>网络访问：用于获取设置页推荐 App 的 App Store 信息；StoreKit 也会向 Apple 查询商品、购买和恢复购买状态。</li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>© 2026 EntroSpire · Duo Capture / 入镜 · <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
